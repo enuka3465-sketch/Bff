@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Just Because 💕</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:"Trebuchet MS",Arial,sans-serif;
+    background:linear-gradient(135deg,#fff1f8,#fff8df,#f0f7ff);
+    color:#513b4d;
+    overflow-x:hidden;
+}
+
+/* floating hearts */
+.heart{
+    position:fixed;
+    bottom:-30px;
+    font-size:20px;
+    animation:float 7s linear infinite;
+    opacity:.7;
+    pointer-events:none;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    15%{
+        opacity:.8;
+    }
+    100%{
+        transform:translateY(-110vh) rotate(25deg);
+        opacity:0;
+    }
+}
+
+.container{
+    width:92%;
+    max-width:620px;
+    margin:auto;
+    padding:45px 0;
+}
+
+.card{
+    background:rgba(255,255,255,.8);
+    border-radius:30px;
+    padding:30px 22px;
+    box-shadow:0 15px 45px rgba(170,100,140,.15);
+    text-align:center;
+}
+
+.top{
+    font-size:45px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    50%{transform:translateY(-8px);}
+}
+
+h1{
+    font-size:38px;
+    margin:10px 0;
+    color:#e66b9a;
+}
+
+.subtitle{
+    font-size:17px;
+    color:#8b6b80;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 28px;
+    border:0;
+    border-radius:30px;
+    background:#f48fb1;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    box-shadow:0 8px 20px rgba(244,143,177,.3);
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+.hidden{
+    display:none;
+}
+
+.letter{
+    margin-top:30px;
+    text-align:left;
+    line-height:1.9;
+    font-size:17px;
+    animation:appear 1s ease;
+}
+
+@keyframes appear{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.highlight{
+    background:#fff0f6;
+    border-radius:20px;
+    padding:18px;
+    margin:22px 0;
+    text-align:center;
+}
+
+.gallery{
+    margin-top:30px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:24px;
+    margin-bottom:18px;
+    box-shadow:0 8px 25px rgba(100,70,90,.15);
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.02);
+}
+
+.quote{
+    margin-top:25px;
+    padding:22px;
+    border-radius:22px;
+    background:#fff8df;
+    font-size:18px;
+    line-height:1.7;
+}
+
+.footer{
+    margin-top:30px;
+    font-size:13px;
+    color:#aa8d9e;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="heart" style="left:10%;animation-delay:0s;">💗</div>
+<div class="heart" style="left:25%;animation-delay:2s;">💕</div>
+<div class="heart" style="left:45%;animation-delay:4s;">💖</div>
+<div class="heart" style="left:65%;animation-delay:1s;">💗</div>
+<div class="heart" style="left:82%;animation-delay:3s;">💞</div>
+
+<div class="container">
+
+<div class="card">
+
+<div class="top">💌</div>
+
+<h1>Just Because...</h1>
+
+<p class="subtitle">
+Sometimes people deserve to be reminded how special they are. 💕
+</p>
+
+<button onclick="openLetter()">
+Open Your Little Letter 💗
+</button>
+
+<div id="letter" class="hidden">
+
+<div class="letter">
+
+<p>
+Heyyy bestieee 🥹💗
+</p>
+
+<p>
+I honestly don't even know where to start because there are so
+many things I could say about you.
+</p>
+
+<p>
+I just wanted to make this little something for you because
+sometimes we get so used to having someone around that we forget
+to actually tell them how much they mean to us.
+</p>
+
+<div class="highlight">
+<strong>
+You are genuinely one of the most important people in my life. 💕
+</strong>
+</div>
+
+<p>
+You're not just my best friend. You're someone I can talk to,
+laugh with, complain to, and just be myself around.
+</p>
+
+<p>
+You've honestly become like a mother figure to me in so many ways.
+You look out for me, give me advice, listen to me, and somehow
+always know when something is wrong. 🥹
+</p>
+
+<p>
+And I hope you know that I notice all those little things.
+I appreciate every conversation, every laugh, every piece of advice,
+and every moment we've shared.
+</p>
+
+<p>
+You have such a special place in my heart, and I genuinely don't
+know what I'd do without you.
+</p>
+
+<p>
+I hope we stay close for a very, very long time because having
+someone like you in my life is something I'll always be grateful for.
+❤️
+</p>
+
+<p>
+So this isn't for a birthday, an anniversary, or any special day...
+</p>
+
+<div class="highlight">
+<strong>
+It's literally just because I wanted you to know how much
+you mean to me. 🥹💗
+</strong>
+</div>
+
+<p>
+Thank you for being you.
+Thank you for always being there.
+And thank you for being one of the people who makes life a little
+better just by being in it. 🌷
+</p>
+
+<p>
+Love you loads, bestie. 💕
+</p>
+
+<p>
+<strong>
+— From your girl 💗
+</strong>
+</p>
+
+</div>
+
+<div class="gallery">
+
+<h2>📸 A Few Of Our Memories</h2>
+
+<img src="photo1.jpg" alt="Our memory">
+
+<img src="photo2.jpg" alt="Our memory">
+
+<img src="photo3.jpg" alt="Our memory">
+
+</div>
+
+<div class="quote">
+✨ Some people enter your life as friends,
+then slowly become family. ✨
+</div>
+
+<div class="footer">
+    Made with 💗 by Little Moments<br><br>
+    Want your own personalized surprise?<br>
+    📲 WhatsApp: <strong>08038344770</strong>
+</div>
+
+</div>
+
+<script>
+function openLetter(){
+
+    const letter = document.getElementById("letter");
+
+    letter.classList.remove("hidden");
+
+    setTimeout(function(){
+
+        letter.scrollIntoView({
+            behavior:"smooth"
+        });
+
+    },100);
+}
+</script>
+
+</body>
+</html>
